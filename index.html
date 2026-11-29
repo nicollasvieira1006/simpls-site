@@ -502,6 +502,54 @@
 						<div id="categoryChart" class="chart-layout"></div>
 					</div>
 				</section>
+
+				<section class="panel" id="goalsPanel" style="display: none">
+					<div class="list-header">
+						<h2>Metas Financeiras</h2>
+					</div>
+					<div id="goalsList">
+						<p>Nenhuma meta definida. Clique em 'Adicionar Meta' para cadastrar.</p>
+					</div>
+					<form id="goalForm" style="margin-top: 16px; display: none">
+						<div class="form-group">
+							<label for="goalName">Nome da Meta</label>
+							<input type="text" id="goalName" placeholder="Ex: Férias, Casa própria, Emergência" required>
+						</div>
+						<div class="form-group">
+							<label for="goalAmount">Valor Alvo (R$)</label>
+							<input type="number" id="goalAmount" min="1" step="10" required>
+						</div>
+						<div class="form-group">
+							<label for="goalDate">Prazo (Data)</label>
+							<input type="date" id="goalDate" required>
+						</div>
+						<button type="submit" class="submit-btn" style="width: 100%; margin-top: 8px">Salvar Meta</button>
+					</form>
+				</section>
+
+				<section class="panel" id="goalsPanel" style="display: none">
+					<div class="list-header">
+						<h2>Metas Financeiras</h2>
+					</div>
+					<div id="goalsList">
+						<p>Nenhuma meta definida. Clique em "Adicionar Meta" no menu lateral.</p>
+					</div>
+					<form id="goalForm" style="margin-top: 16px; display: none">
+						<div class="form-group">
+							<label for="goalName">Nome da Meta</label>
+							<input type="text" id="goalName" placeholder="Ex: Férias, Casa própria, Emergência" required>
+						</div>
+						<div class="form-group">
+							<label for="goalAmount">Valor Alvo (R$)</label>
+							<input type="number" id="goalAmount" min="1" step="10" required>
+						</div>
+						<div class="form-group">
+							<label for="goalDate">Prazo (Data)</label>
+							<input type="date" id="goalDate" required>
+						</div>
+						<button type="submit" class="submit-btn" style="width: 100%; margin-top: 8px">Salvar Meta</button>
+					</form>
+				</section>
 			</div>
 		</div>
 
